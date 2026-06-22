@@ -1,0 +1,13 @@
+brew "uv"
+brew "direnv"
+brew "starship"
+brew "zoxide"
+brew "fzf"
+brew "eza"
+brew "bat"
+brew "ripgrep"
+brew "fd"
+brew "zsh-autosuggestions"
+brew "zsh-syntax-highlighting"
+
+cask "font-jetbrains-mono-nerd-font"
